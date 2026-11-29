@@ -109,3 +109,15 @@ For a usable minimal harness, leave the target project with:
 - [ ] Documented verification evidence or next action
 
 If you cannot create files, provide exact file contents and commands instead.
+
+
+<!-- self-evolve:v1 -->
+## Learnings / self-improvement
+
+- After each use, append a dated, non-sensitive entry to `LEARNINGS.md` next to this file:
+  `- YYYY-MM-DD - context - lesson or fix`. Never write secrets, tokens, credentials, PII,
+  customer data, internal hostnames or OCIDs.
+- When a lesson repeats or is clearly durable, fold it into this SKILL.md and mark the
+  LEARNINGS entry `folded`.
+- Keep this SKILL.md within its size budget (about 500 lines / 20 KB); move detail to references.
+<!-- /self-evolve -->
